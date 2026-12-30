@@ -1,0 +1,11 @@
+{
+	"appId": "app.batchfund.mobile",
+	"appName": "Batchfund",
+	"webDir": "mobile-dist",
+	"android": {
+		"allowMixedContent": true
+	},
+	"server": {
+		"androidScheme": "https"
+	}
+}
